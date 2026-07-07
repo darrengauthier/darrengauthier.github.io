@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DCG Media & Communications Services</title>
+<style>
+  :root{
+    --ink:#22201c;
+    --cream:#f4f1ea;
+    --paper:#fbf9f4;
+    --teal:#2f5d62;
+    --ochre:#c8843d;
+    --walnut:#6b4f36;
+    --line:#d8d0c0;
+    --muted:#6d675c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);background:var(--cream);line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2;letter-spacing:-.01em}
+  a{color:var(--teal);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 28px}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(251,249,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{font-family:Georgia,serif;font-size:1.15rem;font-weight:600;letter-spacing:.02em}
+  .brand span{color:var(--ochre)}
+  .navlinks a{margin-left:26px;color:var(--ink);font-size:.83rem;text-transform:uppercase;letter-spacing:.12em}
+  .navlinks a:hover{color:var(--teal);text-decoration:none}
+  @media(max-width:640px){.navlinks{display:none}}
+
+  .hero{padding:110px 0 90px;border-bottom:1px solid var(--line)}
+  .eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;color:var(--ochre);font-weight:700;margin-bottom:22px}
+  .hero h1{font-size:3.3rem;max-width:15ch;margin-bottom:24px}
+  .hero p{font-size:1.22rem;color:var(--muted);max-width:56ch;font-family:Georgia,serif;font-style:italic}
+  .cta{display:inline-block;margin-top:38px;background:var(--teal);color:var(--paper);padding:14px 30px;border-radius:2px;font-size:.82rem;text-transform:uppercase;letter-spacing:.14em}
+  .cta:hover{background:var(--ink);text-decoration:none}
+  @media(max-width:640px){.hero h1{font-size:2.2rem}}
+
+  section{padding:82px 0;border-bottom:1px solid var(--line)}
+  .sec-label{text-transform:uppercase;letter-spacing:.24em;font-size:.72rem;color:var(--ochre);font-weight:700;margin-bottom:16px}
+  .sec-title{font-size:2rem;margin-bottom:20px;max-width:20ch}
+  .lead{font-size:1.08rem;color:var(--muted);max-width:62ch}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  @media(max-width:760px){.two{grid-template-columns:1fr;gap:32px}}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:44px;background:var(--line);border:1px solid var(--line)}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--paper);padding:34px 30px}
+  .card .num{font-family:Georgia,serif;color:var(--ochre);font-size:.9rem;letter-spacing:.1em}
+  .card h3{font-size:1.25rem;margin:10px 0 12px}
+  .card p{color:var(--muted);font-size:.97rem}
+
+  .clients{padding:82px 0;background:var(--ink);color:var(--cream);border:none}
+  .clients .sec-label{color:var(--ochre)}
+  .clients .sec-title{color:var(--cream)}
+  .clist{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;margin-top:40px;background:#3a362f;border:1px solid #3a362f}
+  @media(max-width:640px){.clist{grid-template-columns:1fr}}
+  .citem{background:var(--ink);padding:26px 28px}
+  .citem strong{font-family:Georgia,serif;font-size:1.1rem;font-weight:600;color:var(--cream)}
+  .citem span{display:block;color:#a49b8b;font-size:.9rem;margin-top:5px}
+
+  .principles{margin-top:38px;display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+  @media(max-width:760px){.principles{grid-template-columns:1fr}}
+  .principles h3{font-size:1.1rem;margin-bottom:8px;color:var(--teal)}
+  .principles p{color:var(--muted);font-size:.95rem}
+
+  #contact{text-align:center;border-bottom:none}
+  #contact .sec-title{margin:0 auto 18px;max-width:none}
+  #contact .lead{margin:0 auto 30px}
+  .contactmail{font-family:Georgia,serif;font-size:1.4rem;color:var(--teal)}
+
+  footer{background:var(--paper);border-top:1px solid var(--line);padding:34px 0;text-align:center;color:var(--muted);font-size:.83rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand">DCG <span>&middot;</span> Media &amp; Communications</div>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#clients">Work</a>
+        <a href="#approach">Approach</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Baton Rouge &middot; New Orleans &middot; Est. 2017</div>
+    <h1>Communications built on the record.</h1>
+    <p>Strategic communications, editorial journalism, and media production for principals who value precision, discretion, and gravitas.</p>
+    <a class="cta" href="#contact">Start a conversation</a>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <div class="sec-label">The Firm</div>
+      <h2 class="sec-title">A founder-led communications practice.</h2>
+    </div>
+    <div>
+      <p class="lead">DCG Media &amp; Communications Services is an independent firm serving publishers, elected officials, campaigns, and civic organizations across South Louisiana. Founded in 2017, the practice pairs newsroom discipline with the production craft of broadcast and print - counsel that is careful with the facts, deliberate in tone, and mindful of every principal's reputation.</p>
+      <p class="lead" style="margin-top:18px">Every engagement is handled personally, sourced strictly, and delivered to standard.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-label">Capabilities</div>
+    <h2 class="sec-title">What the firm does.</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>Editorial &amp; Publishing</h3>
+        <p>Newspaper and community-page production, AP-style reporting and editing, and the editorial systems that keep a publication credible and on schedule.</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>Public Relations &amp; Strategic Communications</h3>
+        <p>Messaging, statements, and reputation counsel for principals and institutions - calm, on-message, and built to hold up under scrutiny.</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>Social &amp; Digital Media</h3>
+        <p>Account strategy and day-to-day management for officials and organizations, with a steady, disciplined public voice.</p>
+      </div>
+      <div class="card">
+        <div class="num">04</div>
+        <h3>Media Production</h3>
+        <p>Video editing, photography, and broadcast and sports production - full command of the tools, from the field to the final cut.</p>
+      </div>
+      <div class="card">
+        <div class="num">05</div>
+        <h3>Public Affairs &amp; Campaigns</h3>
+        <p>Communications support for PACs, unions, and civic causes that need a clear, defensible message in the public square.</p>
+      </div>
+      <div class="card">
+        <div class="num">06</div>
+        <h3>Advisory &amp; Retainer</h3>
+        <p>Ongoing, cycle-based counsel for clients who want a trusted hand on their communications rather than a one-off project.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="clients" id="clients">
+  <div class="wrap">
+    <div class="sec-label">Selected Work</div>
+    <h2 class="sec-title">Clients &amp; engagements.</h2>
+    <div class="clist">
+      <div class="citem"><strong>Sullivan Holdings</strong><span>The Southern Reveille &amp; Mandeville First community page</span></div>
+      <div class="citem"><strong>Hon. Lori White</strong><span>District Judge, 18th Judicial District Court - digital &amp; social</span></div>
+      <div class="citem"><strong>Louisiana Judicial Integrity PAC</strong><span>Public affairs communications</span></div>
+      <div class="citem"><strong>Baton Rouge Union of Police</strong><span>Organizational &amp; member communications</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="approach">
+  <div class="wrap">
+    <div class="sec-label">How We Work</div>
+    <h2 class="sec-title">Standards, not shortcuts.</h2>
+    <div class="principles">
+      <div>
+        <h3>On the record</h3>
+        <p>Strict sourcing and factual discipline. If it can't be stood behind, it doesn't go out.</p>
+      </div>
+      <div>
+        <h3>Discretion</h3>
+        <p>Principals are handled with judgment and confidentiality. Reputation is the product.</p>
+      </div>
+      <div>
+        <h3>Craft</h3>
+        <p>Broadcast-grade production and clean, deliberate writing - delivered to a professional finish.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-label">Contact</div>
+    <h2 class="sec-title">Let's talk about the work.</h2>
+    <p class="lead">New engagements and press inquiries are welcome. Reach the firm directly.</p>
+    <a class="contactmail" href="mailto:info@dcgmedia.com">info@dcgmedia.com</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    &copy; 2026 DCG Media &amp; Communications Services &middot; Baton Rouge, Louisiana &middot; Established 2017
+  </div>
+</footer>
+
+</body>
+</html>
